@@ -1,4 +1,4 @@
-# General info
+# Elevators Wiki
 
 * [About This Project](https://github.com/TheDarkun/Elevators/wiki/About)
 * [Design Sprint](https://github.com/TheDarkun/Elevators/wiki/Design-Sprint)
